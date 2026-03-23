@@ -1,0 +1,19 @@
+DEVELOPER RULES & USAGE GUIDE
+=============================
+Author: Harry (CoderO2)
+Project: Safe Admin Tools Pro
+
+1. ADMINISTRATIVE PRIVILEGES
+   This tool executes system-level commands. It MUST be run as 
+   Administrator to function correctly.
+
+2. MODIFICATION
+   You are free to add buttons and commands in the main.py file. 
+   Do not remove the developer credit in the sidebar or window title.
+
+3. SAFETY
+   Never add commands that delete user data or modify the registry 
+   unless you have verified the syntax.
+
+4. DISTRIBUTION
+   If sharing this tool, include the LICENSE and README files.
